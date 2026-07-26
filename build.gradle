@@ -46,6 +46,10 @@ allprojects {
 
 	repositories {
 		maven {
+			name = "Neoforge-26w14a"
+			url = "file:///${rootProject.projectDir}/Neoforge-26w14a".replace('\\', '/')
+		}
+		maven {
 			url = "https://maven.blamejared.com/"
 		}
 	}
